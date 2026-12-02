@@ -53,7 +53,7 @@ Run Lighthouse (Chrome DevTools → Lighthouse → Mobile) or webpagetest.org on
 | Total Blocking Time | | |
 | Repeat-visit load time | | |
 
-Screenshots go in your submission (see the brief).
+
 
 ## Accessibility strategy
 - Semantic landmarks: `header`, `nav`, `main`, `section`, `article`, `aside`, `footer`, `address`
